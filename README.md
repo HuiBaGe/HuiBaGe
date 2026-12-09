@@ -20,7 +20,7 @@
 
 | Project | Description |
 | --- | --- |
-| [ZFOCEVB_LV24](https://github.com/HuiBaGe/ZFOCEVB_LV24) | Open-source FOC motor driver development board — 7–24 V, up to 5 A, GD32F303 + EG2124A, three-shunt current sensing, sensorless & sensored FOC. Schematic, PCB, BOM and LCEDA Pro project files included. |
+| [QFOCEVB_LV24](https://github.com/HuiBaGe/QFOCEVB_LV24) | Open-source FOC motor driver development board — 7–24 V, up to 5 A, GD32F303 + EG2124A, three-shunt current sensing, sensorless & sensored FOC. Schematic, PCB, BOM and LCEDA Pro project files included. |
 
 ## 中文
 
@@ -33,4 +33,4 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| [ZFOCEVB_LV24](https://github.com/HuiBaGe/ZFOCEVB_LV24) | 开源 FOC 电机驱动开发板 —— 7–24V / 最大 5A，GD32F303 + EG2124A，三电阻电流采样，有感 / 无感 FOC。含原理图、PCB、BOM 和嘉立创EDA专业版工程文件。 |
+| [QFOCEVB_LV24](https://github.com/HuiBaGe/QFOCEVB_LV24) | 开源 FOC 电机驱动开发板 —— 7–24V / 最大 5A，GD32F303 + EG2124A，三电阻电流采样，有感 / 无感 FOC。含原理图、PCB、BOM 和嘉立创EDA专业版工程文件。 |
